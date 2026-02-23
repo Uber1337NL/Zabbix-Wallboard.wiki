@@ -115,8 +115,8 @@ Zabbix API handles this internally, no configuration needed.
 
 For issues, questions, or contributions:
 
-- **Issues**: GitHub Issues
-- **Documentation**: This README file.
+- **Issues**:[GitHub Issues](https://github.com/Uber1337NL/zabbix-wallboard/issues)
+- **Documentation**: [GitHub Wiki](https://github.com/Uber1337NL/zabbix-wallboard/wiki)
 
 ## License
 
@@ -128,6 +128,3 @@ MIT License
 - Contributors: dranktaxi.nl en thuisbezorgd.nl
 - Built with: PHP, jQuery, Zabbix API
 
----
-**Last Updated**: 2026-02-22
-**Version**: 2.0.1

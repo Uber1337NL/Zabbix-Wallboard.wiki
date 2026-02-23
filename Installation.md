@@ -39,9 +39,10 @@ The application supports three methods for setting environment variables:
 | Variable | Description | Example |
 | -------- | ----------- | ------- |
 | `ZABBIX_URL` | Full URL to Zabbix API endpoint | `https://zabbix.example.com/api_jsonrpc.php` |
-| `ZABBIX_USERNAME` | Zabbix API user | `zbxwallboard` |
-| `ZABBIX_PASSWORD` | Zabbix API password | `SuperSecretPass123` |
-| `ZABBIX_BASIC_AUTH` | Enable HTTP Basic Auth (0 or 1) | `0` |
+| `ZABBIX_API_TOKEN` | Zabbix API user | `123456xxxxxx` |
+| `BASIC_AUT` | Use Basic HTTP Authentication | false |
+| `ZABBIX_BASIC_AUTH_USER` | Zabbix Basic HTTP auth username | zbxwallboard |
+| `ZABBIX_BASIC_AUTH_PASS` | Zabbix Basic HTTP auth password | MySuperSecretPassword |
 
 # Apache Setup
 

@@ -1,7 +1,6 @@
+# Common Issues
 
-## Troubleshooting Common Issues
-
-#### "No active API login" Error
+## "No active API login" Error
 
 **Cause**: Invalid credentials or API user doesn't exist
 **Solution**:
@@ -10,7 +9,7 @@
 2. Check Zabbix user exists and has API access
 3. Check Zabbix API endpoint URL is correct
 
-#### "API Error: Permission denied"
+## "API Error: Permission denied"
 
 **Cause**: Zabbix user lacks necessary permissions
 **Solution**:
@@ -18,7 +17,7 @@
 1. Grant "Zabbix User" or higher role to API user
 2. Ensure user has access to required host groups
 
-#### Session Expires Immediately
+## Session Expires Immediately
 
 **Cause**: Incorrect session configuration
 **Solution**:
@@ -27,7 +26,7 @@
 2. Verify session directory is writable: `ls -la /var/lib/php/sessions`
 3. Check PHP session configuration: `php -i | grep session`
 
-#### Environment Variables Not Loading
+## Environment Variables Not Loading
 
 **Cause**: Web server configuration not applied
 **Solution**:
@@ -47,7 +46,7 @@ sudo systemctl restart nginx
 sudo systemctl restart php8.2-fpm
 ```
 
-#### SSL Certificate Verification Failed
+## SSL Certificate Verification Failed
 
 **Cause**: Self-signed certificate or CA not trusted
 **Solution**:
@@ -56,7 +55,7 @@ sudo systemctl restart php8.2-fpm
 2. For production: Add CA certificate to system trust store
 3. Alternative: Update `CURLOPT_CAINFO` with CA bundle path
 
-#### "Invalid CSRF token" Error
+## "Invalid CSRF token" Error
 
 **Cause**: Session expired or cookies blocked
 **Solution**:
@@ -103,10 +102,10 @@ opcache.max_accelerated_files=4000
 opcache.revalidate_freq=60
 ```
 
-#### Enable Browser Caching
+### Enable Browser Caching
 
 See Nginx/Apache configuration examples above for static file caching.
 
-#### Database Connection Pooling
+### Database Connection Pooling
 
 Zabbix API handles this internally, no configuration needed.

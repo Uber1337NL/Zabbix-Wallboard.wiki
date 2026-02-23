@@ -28,8 +28,6 @@ sudo chmod -R 755 /var/www/zabbix-wallboard
 
 # 3. Configure Web Server
 
-See [Configuration](#configuration) section below.
-
 ## Configuration
 
 ### Environment Variables

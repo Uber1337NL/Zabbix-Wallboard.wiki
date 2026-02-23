@@ -2,22 +2,6 @@ Welcome to the zabbix-wallboard wiki!
 
 A secure, modern dashboard for displaying Zabbix monitoring alerts in a wallboard/TV display format.
 
-## Table of Contents
-
-- [Features](#features)
-- [Requirements](#requirements)
-- [Installation](#installation)
-- [Configuration](#configuration)
-  - [Environment Variables](#environment-variables)
-  - [Apache Setup](#apache-setup)
-  - [Nginx Setup](#nginx-setup)
-  - [Using .env File](#using-env-file)
-- [Security Features](#security-features)
-- [Usage](#usage)
-- [Changelog](#changelog)
-- [Troubleshooting](#troubleshooting)
-- [License](#license)
-
 ## Features
 
 - **Real-time Monitoring**: Display active Zabbix triggers in a clean, tile-based interface

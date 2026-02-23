@@ -1,3 +1,18 @@
+## Requirements
+
+- **PHP**: 8.2 or higher (due to the usage of the match() function)
+  - Actually the match() function isn'd implemented yet. But since 
+    the upcoming Zabbix v8.0 LTS requires PHP 8.2 we stick to this
+    version and follow the Zabbix requirements. 
+- **PHP Extensions**:
+  - curl
+  - json
+  - openssl
+  - session
+- **Web Server**: Apache 2.4+ or Nginx 1.18+
+- **Zabbix**: 6.4 or higher (API access required)
+- **Composer** (optional, for .env file support)
+
 ## 1. Clone or Download
 
 ```bash

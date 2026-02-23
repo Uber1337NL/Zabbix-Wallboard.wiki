@@ -1,6 +1,4 @@
-## Security Features
-
-### Version 2.0 Security Improvements
+# Version 2.0 Security Improvements
 
 1. **CSRF Protection**: All state-changing operations require valid CSRF tokens
 2. **XSS Prevention**: All output is properly escaped using `htmlspecialchars()`
@@ -21,7 +19,7 @@
 11. No more MetroUI: Removed the MetroUI JavaScript and Font libraries
 12. Updated jQuery from 3.7.0 to 4.0.0
 
-### Security Best Practices
+# Security Best Practices
 
 1. **Use HTTPS**: Always run behind HTTPS in production
 2. **Keep PHP Updated**: Use PHP 8.1 or higher

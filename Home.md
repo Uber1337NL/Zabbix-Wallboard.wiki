@@ -16,3 +16,22 @@ A secure, modern dashboard for displaying Zabbix monitoring alerts in a wallboar
 - **CSRF Protection**: Protection against cross-site request forgery attacks
 - **XSS Prevention**: All output is properly escaped
 - **Reverse Proxy Support**: Works behind reverse proxies with custom paths
+
+
+## Support
+
+For issues, questions, or contributions:
+
+- **Issues**:[GitHub Issues](https://github.com/Uber1337NL/zabbix-wallboard/issues)
+- **Documentation**: [GitHub Wiki](https://github.com/Uber1337NL/zabbix-wallboard/wiki)
+
+## License
+
+MIT License
+
+## Credits
+
+- Original Author: Uber1337NL
+- Contributors: dranktaxi.nl en thuisbezorgd.nl
+- Built with: PHP, jQuery, Zabbix API
+

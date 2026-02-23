@@ -1,4 +1,4 @@
-## Requirements
+# Requirements
 
 - **PHP**: 8.2 or higher
   - The v8.2 requirement is for the upcoming impementation of the match() function *which, as, in v2.0 of the wallboard, isn't implemented yet. The upcoming Zabbix v8.0 LTS release will requires PHP 8.2 we stick to this version and follow the Zabbix requirements. 
@@ -11,7 +11,7 @@
 - **Zabbix**: 6.4 or higher (API access required)
 - **Composer** (optional, for .env file support)
 
-## 1. Clone or Download
+# 1. Clone or Download
 
 ```bash
 cd /var/www
@@ -19,14 +19,14 @@ git clone https://github.com/yourusername/zabbix-wallboard.git
 cd zabbix-wallboard
 ```
 
-## 2. Set Permissions
+# 2. Set Permissions
 
 ```bash
 sudo chown -R www-data:www-data /var/www/zabbix-wallboard
 sudo chmod -R 755 /var/www/zabbix-wallboard
 ```
 
-## 3. Configure Web Server
+# 3. Configure Web Server
 
 See [Configuration](#configuration) section below.
 
@@ -45,9 +45,9 @@ The application supports three methods for setting environment variables:
 | `ZABBIX_PASSWORD` | Zabbix API password | `SuperSecretPass123` |
 | `ZABBIX_BASIC_AUTH` | Enable HTTP Basic Auth (0 or 1) | `0` |
 
-### Apache Setup
+# Apache Setup
 
-#### Method 1: Virtual Host (Recommended)
+## Method 1: Virtual Host (Recommended)
 
 Create/edit Apache virtual host configuration:
 
@@ -103,7 +103,7 @@ sudo a2ensite zabbix-wallboard
 sudo systemctl restart apache2
 ```
 
-#### Method 2: .htaccess
+## Method 2: .htaccess
 
 Create `.htaccess` in the application root:
 
@@ -135,7 +135,7 @@ SetEnv ZABBIX_BASIC_AUTH "0"
 
 **Note**: Ensure `AllowOverride All` is set in your Apache configuration.
 
-### Nginx Setup
+# Nginx Setup
 
 Create/edit Nginx server block:
 
@@ -207,18 +207,18 @@ sudo nginx -t
 sudo systemctl restart nginx
 ```
 
-### Using .env File
+# Using .env File
 
 This method keeps sensitive credentials out of web server configuration files.
 
-#### 1. Install PHP dotenv Library
+## 1. Install PHP dotenv Library
 
 ```bash
 cd /var/www/zabbix-wallboard
 composer require vlucas/phpdotenv
 ```
 
-#### 2. Create .env File
+## 2. Create .env File
 
 ```bash
 nano .env
@@ -234,14 +234,14 @@ ZABBIX_PASSWORD=SuperSecretPassword123
 ZABBIX_BASIC_AUTH=0
 ```
 
-#### 3. Secure .env File
+## 3. Secure .env File
 
 ```bash
 chmod 640 .env
 chown www-data:www-data .env
 ```
 
-#### 4. Update config.php
+## 4. Update config.php
 
 Add at the top of `config.php`:
 
@@ -267,14 +267,14 @@ return [
 ];
 ```
 
-#### 5. Add .env to .gitignore
+## 5. Add .env to .gitignore
 
 ```bash
 echo ".env" >> .gitignore
 echo "vendor/" >> .gitignore
 ```
 
-### Additional Configuration Options
+# Additional Configuration Options
 
 Edit `config.php` to customize:
 

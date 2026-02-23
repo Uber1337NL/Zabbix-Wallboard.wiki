@@ -1,5 +1,3 @@
-# Installation
-
 ## 1. Clone or Download
 
 ```bash

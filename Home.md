@@ -1,5 +1,4 @@
 Welcome to the zabbix-wallboard wiki!
-# Zabbix Wallboard
 
 A secure, modern dashboard for displaying Zabbix monitoring alerts in a wallboard/TV display format.
 

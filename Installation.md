@@ -1,7 +1,7 @@
 # Requirements
 
 - **PHP**: 8.2 or higher
-  - The v8.2 requirement is for the upcoming impementation of the match() function *which, as, in v2.0 of the wallboard, isn't implemented yet. The upcoming Zabbix v8.0 LTS release will requires PHP 8.2 we stick to this version and follow the Zabbix requirements. 
+  - The v8.2 requirement is for the upcoming impementation of the match() function *which, as, in v2.0 of the wallboard, isn't implemented yet. The upcoming Zabbix v8.0 LTS release will requires PHP 8.2 we stick to this version and follow the Zabbix requirements. Apart from that, all versions older than PHP8.2 are End of Life. PHP 8.2 is supported till December 31, 2026
 - **PHP Extensions**:
   - curl
   - json
